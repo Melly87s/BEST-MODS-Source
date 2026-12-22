@@ -1,0 +1,9 @@
+LIBRARY powrprof
+EXPORTS
+    CallNtPowerInformation=BestCallNtPowerInformation
+    GetPwrCapabilities=BestGetPwrCapabilities
+    IsPwrShutdownAllowed=BestIsPwrShutdownAllowed
+    SetSuspendState=BestSetSuspendState
+    PowerDeterminePlatformRole=BestPowerDeterminePlatformRole
+    PowerReadACValueIndex=BestPowerReadACValueIndex
+    PowerReadDCValueIndex=BestPowerReadDCValueIndex
